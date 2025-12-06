@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<head>
+    <title>Edit Runner</title>
+</head>
+<body>
+<h2>Sample Thymeleaf Form</h2>
+<form th:action="@{/mcsr/runner/update}" th:object="${runner}" method="post">
+    <input type="hidden" th:field="*{id}" />
+    <label for="name">Name:</label>
+
+    <input type="text" id="name" name="name"  th:field="*{name}"/><br/><br/>
+
+    <label> PB:</label>
+    <input type="text" id="pb" name="pb" /><br/><br/>
+
+    <button type="submit">Submit</button>
+</form>
+</body>
+</html>
